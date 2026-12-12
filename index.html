@@ -4,12 +4,12 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Serial Tags LLC | Laser Engraving &amp; Manufacturing, Clermont FL</title>
-<meta name="description" content="Serial Tags LLC — laser engraving, cutting, and custom manufacturing in Clermont, FL, shipping nationwide. Equipment ID plates, safety signage, custom parts, and industrial automation. Free digital proofs, low minimums.">
+<meta name="description" content="Serial Tags LLC - laser engraving, cutting, and custom manufacturing in Clermont, FL, shipping nationwide. Equipment ID plates, safety signage, custom parts, and industrial automation. Free digital proofs, low minimums.">
 <meta name="theme-color" content="#16181b">
 <link rel="canonical" href="https://www.serialtags.com/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Serial Tags LLC">
-<meta property="og:title" content="Serial Tags LLC — Laser Engraving &amp; Custom Manufacturing">
+<meta property="og:title" content="Serial Tags LLC - Laser Engraving &amp; Custom Manufacturing">
 <meta property="og:description" content="Laser engraving, cutting, and custom manufacturing in the USA. Free digital proofs, low minimums.">
 <meta property="og:url" content="https://www.serialtags.com/">
 <meta property="og:image" content="https://www.serialtags.com/og-image.png">
@@ -17,6 +17,10 @@
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="Serial Tags LLC engraved stainless data plate">
 <meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Serial Tags LLC - Laser Engraving &amp; Custom Manufacturing">
+<meta name="twitter:description" content="Laser engraving, cutting, and custom manufacturing in the USA. Free digital proofs, low minimums.">
+<meta name="twitter:image" content="https://www.serialtags.com/og-image.png">
+<meta name="twitter:image:alt" content="Serial Tags LLC engraved stainless data plate">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="icon" href="favicon-32.png" type="image/png" sizes="32x32">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
@@ -30,7 +34,7 @@
   "image": "https://www.serialtags.com/og-image.png",
   "logo": "https://www.serialtags.com/apple-touch-icon.png",
   "description": "Laser engraving, cutting, and custom manufacturing: equipment ID plates, safety signage, tooling, and custom parts.",
-  "address": {"@type": "PostalAddress", "addressLocality": "Clermont", "addressRegion": "FL", "addressCountry": "US"},
+  "address": {"@type": "PostalAddress", "addressLocality": "Clermont", "addressRegion": "FL", "postalCode": "34714", "addressCountry": "US"},
   "areaServed": "US",
   "makesOffer": [
     {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Laser engraving and marking"}},
@@ -110,7 +114,8 @@ nav a:hover{color:var(--accent)}
 .specbar span{font-size:13px;color:var(--on-dark-muted)}
 
 /* Sections */
-section{padding:72px 0;scroll-margin-top:60px}
+section{padding:72px 0;scroll-margin-top:88px}
+#quote{scroll-margin-top:88px}
 .shade{background:var(--shade)}
 .sec-head{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:8px 24px;margin-bottom:32px}
 .sec-head .num{display:block;font:600 13px/1 var(--mono);color:var(--accent);letter-spacing:.1em;margin-bottom:10px}
@@ -178,6 +183,7 @@ main{overflow-x:clip}
 .chip[aria-expanded="true"]{border-color:var(--ink);background:var(--bg)}
 .mat-pop{position:absolute;z-index:20;width:340px;max-width:calc(100% - 32px);background:var(--paper);border:1px solid var(--ink);box-shadow:6px 6px 0 var(--accent-bg),0 18px 40px rgba(0,0,0,.18);padding:18px}
 .mat-pop::before{content:"";position:absolute;top:-7px;left:var(--arrow,24px);width:12px;height:12px;background:var(--paper);border-left:1px solid var(--ink);border-top:1px solid var(--ink);transform:rotate(45deg)}
+.mat-pop.above::before{top:auto;bottom:-7px;border-left:0;border-top:0;border-right:1px solid var(--ink);border-bottom:1px solid var(--ink)}
 .mp-x{position:absolute;top:6px;right:8px;appearance:none;background:none;border:0;cursor:pointer;font:400 24px/1 var(--sans);color:var(--muted);padding:4px 6px}
 .mp-x:hover{color:var(--ink)}
 .mp-top{display:flex;gap:14px;align-items:flex-start;padding-right:18px}
@@ -245,7 +251,7 @@ main{overflow-x:clip}
 .cover>div{border:1px solid var(--line-dark);background:var(--ink-2);padding:22px}
 .cover h3{display:flex;align-items:center;gap:10px;margin:0 0 8px;color:#fff;font:600 13px/1.4 var(--mono);text-transform:uppercase;letter-spacing:.08em}
 .cover h3 span{width:22px;height:22px;display:grid;place-items:center;font-size:13px;color:#fff}
-.yes span{background:#3f8a5a}
+.yes span{background:#2f6b45}
 .no span{background:#8a3f3f}
 .cover p{margin:0;font-size:14.5px;color:var(--on-dark-muted)}
 
@@ -364,15 +370,47 @@ footer{background:var(--ink);border-top:1px solid var(--line-dark)}
   .mail-big svg{width:24px;height:24px}
   .mail-big b{display:none}
 }
-@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.a-card,.card,.mail-big,.mail-big b{transition:none}}
+.skip{position:absolute;left:12px;top:8px;z-index:40;background:#fff;color:var(--ink);padding:10px 14px;transform:translateY(-160%)}
+.skip:focus{transform:none}
+a:focus-visible,button:focus-visible,summary:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.paths{display:flex;flex-wrap:wrap;gap:10px;margin-top:18px}
+.paths a{color:var(--on-dark);font:500 12px/1.3 var(--mono);text-transform:uppercase;letter-spacing:.06em;text-decoration:none;border-bottom:1px solid var(--accent);padding-bottom:2px}
+.paths a:hover{color:var(--accent)}
+.card-custom{grid-column:1/-1}
+.facts{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:28px}
+.fact{border:1px solid var(--line-dark);background:var(--ink-2);padding:16px 18px}
+.fact b{display:block;color:#fff;font:600 15px/1.3 var(--sans);margin-bottom:4px}
+.fact p{margin:0;color:var(--on-dark-muted);font-size:14.5px}
+.care{margin-top:28px;border:1px solid var(--line-dark);background:var(--ink-2);padding:22px}
+.care h3{margin:0 0 10px;color:#fff;font:600 17px/1.3 var(--sans)}
+.care ul{margin:0;padding-left:18px;color:var(--on-dark-muted)}
+.care li{margin:0 0 6px}
+.quote-form{display:grid;gap:12px;margin-top:8px}
+.quote-form label{display:grid;gap:6px;color:var(--on-dark);font-size:14px}
+.quote-form input,.quote-form select,.quote-form textarea{width:100%;min-height:44px;padding:10px 12px;border:1px solid var(--line-dark);background:var(--ink);color:#fff;font:16px/1.4 var(--sans)}
+.quote-form textarea{min-height:120px;resize:vertical}
+.quote-form .row{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.quote-form .hint{margin:0;color:var(--on-dark-muted);font-size:13.5px}
+.quote-form .err{margin:0;color:#ffb4a8;font-size:14px}
+.hp{position:absolute;left:-10000px;width:1px;height:1px;overflow:hidden}
+.side a.map{color:#fff}
+@media (max-width:720px){
+  .menu-btn,.btn-sm,.filter,.copy,.mp-x{min-height:44px;min-width:44px}
+  .menu-btn,.btn-sm{min-width:44px}
+  .chip{min-height:44px}
+  .cdot{min-width:44px;min-height:44px}
+  .quote-form .row,.facts{grid-template-columns:1fr}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.a-card,.card,.mail-big,.mail-big b,.plate::before{transition:none}}
 </style>
 </head>
 <body id="top">
+<a class="skip" href="#main">Skip to content</a>
 <script>document.documentElement.classList.add("js")</script>
 
 <header>
   <div class="wrap head">
-    <a class="wordmark" href="#top" aria-label="Serial Tags LLC — top">
+    <a class="wordmark" href="#top" aria-label="Serial Tags LLC - top">
       <svg viewBox="0 0 32 32" aria-hidden="true"><rect x="3" y="7" width="26" height="18" rx="2.5" fill="none" stroke="#fff" stroke-width="2"/><circle cx="9" cy="16" r="2.2" fill="#e5703a"/><path d="M15 12.5h9M15 16h9M15 19.5h6" stroke="#fff" stroke-width="1.8" stroke-linecap="round"/></svg>
       SERIAL TAGS <span>LLC</span>
     </a>
@@ -382,18 +420,19 @@ footer{background:var(--ink);border-top:1px solid var(--line-dark)}
         <li><a href="#automation">Automation</a></li>
         <li><a href="#materials">Materials</a></li>
         <li><a href="#process">How it works</a></li>
-        <li><a href="#team">About</a></li>
         <li><a href="#faq">FAQ</a></li>
+        <li><a href="#team">Team</a></li>
+        <li><a href="#contact">Contact</a></li>
       </ul>
     </nav>
     <div class="head-cta">
-      <a class="btn btn-accent btn-sm" href="#contact"><span class="hide-sm">Get a&nbsp;</span>quote</a>
+      <a class="btn btn-accent btn-sm" href="#quote"><span class="hide-sm">Get a&nbsp;</span>quote</a>
       <button class="menu-btn" type="button" aria-expanded="false" aria-controls="nav-list">Menu</button>
     </div>
   </div>
 </header>
 
-<main>
+<main id="main">
 
   <!-- HERO -->
   <div class="hero dark grid-bg">
@@ -404,9 +443,10 @@ footer{background:var(--ink);border-top:1px solid var(--line-dark)}
           <h1>Precision parts, permanent markings, <em>smarter workflows.</em></h1>
           <p class="lede">Data plates, signage, and custom parts, plus microcontroller-based automation that gives your team back hours every week. Designed, built, and tested in our own shop in Clermont, Florida.</p>
           <div class="cta hero-cta">
-            <a class="btn btn-accent btn-lg" href="mailto:service@serialtags.com?subject=Quote%20request&amp;body=Hi%20Serial%20Tags%2C%0A%0AWhat%20I%20need%3A%20%0ASize%20%28inches%29%3A%20%0AMaterial%20/%20finish%3A%20%0AQuantity%3A%20%0ANeeded%20by%3A%20%0AShipping%20ZIP%3A%20%0A%0A%28Artwork%20or%20CAD%20files%20attached%29%0A%0AName%3A%20%0ACompany%3A%20%0A">Email us your project →</a>
+            <a class="btn btn-accent btn-lg" href="#quote">Start a quote →</a>
             <a class="btn btn-ghost btn-lg" href="#automation">Automate a task</a>
           </div>
+          <p class="paths"><a href="#services" data-filter-link="ind">Parts and markings</a><a href="#services" data-filter-link="evt">Gifts and events</a></p>
           <p class="cta-note"><i aria-hidden="true"></i>Typical reply within 24 hours · Made in the USA · <a href="mailto:service@serialtags.com">service@serialtags.com</a></p>
         </div>
 
@@ -510,7 +550,7 @@ footer{background:var(--ink);border-top:1px solid var(--line-dark)}
           <li class="card" data-cat="ind">
             <div class="card-top"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.5c3 4 5.5 7.4 5.5 10.3a5.5 5.5 0 1 1-11 0C6.5 10.9 9 7.5 12 3.5z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><path d="M4 20.5h16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg></div>
             <h3>Surface structuring</h3>
-            <p>Laser texturing that makes surfaces hydrophobic or hydrophilic, or changes friction.</p>
+            <p>Laser texturing that makes surfaces hydrophobic or hydrophilic, or changes friction. The proof shows the texture before production starts.</p>
             <ul class="tags"><li>Metals</li><li>Texturing</li></ul>
           </li>
           <li class="card" data-cat="med">
@@ -522,7 +562,7 @@ footer{background:var(--ink);border-top:1px solid var(--line-dark)}
           <li class="card" data-cat="med">
             <div class="card-top"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/><path d="M7 12V6.5M12 12V4.5M17 12V6.5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/><circle cx="7" cy="6.5" r="1" fill="currentColor"/><circle cx="12" cy="4.5" r="1" fill="currentColor"/><circle cx="17" cy="6.5" r="1" fill="currentColor"/></svg></div>
             <h3>Fluid &amp; pneumatic manifolds</h3>
-            <p>Milled channels for microfluidics and pneumatic distribution blocks.</p>
+            <p>Milled channels for microfluidics and pneumatic distribution blocks. The proof shows the channel layout before production starts.</p>
             <ul class="tags"><li>Acrylic</li><li>Delrin</li><li>Aluminum</li></ul>
           </li>
           <li class="card" data-cat="med">
@@ -577,7 +617,7 @@ footer{background:var(--ink);border-top:1px solid var(--line-dark)}
             <div class="card-top"><span class="plus" aria-hidden="true">+</span></div>
             <h3>Don't see your part?</h3>
             <p>Send a sketch, drawing, or sample. Most of our catalog started as a one-off.</p>
-            <a class="card-link" href="mailto:service@serialtags.com?subject=Custom%20part%20inquiry&amp;body=Hi%20Serial%20Tags%2C%0A%0AWhat%20I%20need%3A%20%0ASize%20%28inches%29%3A%20%0AMaterial%20/%20finish%3A%20%0AQuantity%3A%20%0ANeeded%20by%3A%20%0AShipping%20ZIP%3A%20%0A%0A%28Artwork%20or%20CAD%20files%20attached%29%0A%0AName%3A%20%0ACompany%3A%20%0A">Email us your part →</a>
+            <a class="card-link" href="#quote" data-quote="part">Send us your part →</a>
           </li>
       </ul>
     </div>
@@ -654,7 +694,7 @@ footer{background:var(--ink);border-top:1px solid var(--line-dark)}
           <li><b>02</b>Build and test a prototype</li>
           <li><b>03</b>Install, label, and document it</li>
         </ol>
-        <a class="btn btn-accent" href="mailto:service@serialtags.com?subject=Automation%20inquiry&amp;body=Hi%20Serial%20Tags%2C%0A%0AThe%20task%20or%20process%3A%20%0AHow%20it%27s%20done%20today%20%28who%2C%20how%20often%2C%20how%20long%29%3A%20%0AWhat%20we%27d%20like%20it%20to%20do%3A%20%0ARough%20volume%20%28per%20day%20or%20week%29%3A%20%0ALocation%20%28city/state%29%3A%20%0A%0A%28Photos%20or%20video%20of%20the%20setup%20attached%29%0A%0AName%3A%20%0ACompany%3A%20%0A">Describe a task to automate →</a>
+        <a class="btn btn-accent" href="#quote" data-quote="automation">Describe a task to automate →</a>
       </div>
     </div>
   </section>
@@ -766,15 +806,33 @@ footer{background:var(--ink);border-top:1px solid var(--line-dark)}
         <li><div class="dot"><b>03</b></div><strong>Approve proof</strong><p>Free digital proof. Nothing runs until you sign off.</p></li>
         <li><div class="dot"><b>04</b></div><strong>Produce &amp; ship</strong><p>Made, inspected, and shipped from our US facility.</p></li>
       </ol>
+      <div class="facts">
+        <div class="fact"><b>Quote reply</b><p>Typically within 24 hours. The quote includes per-unit price, lead time, and shipping.</p></div>
+        <div class="fact"><b>Lead time</b><p>Production timing is written on your quote and locked when you approve the proof. Include a deadline and we will say whether we can make it.</p></div>
+        <div class="fact"><b>Laser work area</b><p>Shop laser jobs fit a work area of 19.61 x 12.56 inches. If the part is larger, say so and we will tell you whether we can make it.</p></div>
+        <div class="fact"><b>Size, thickness, and detail</b><p>Typical cut and engrave tolerance is ±0.005". Thickness and the smallest readable detail are confirmed on the quote and the free proof.</p></div>
+        <div class="fact"><b>Minimums</b><p>Most products can be ordered as a single piece. Any volume can be quoted.</p></div>
+        <div class="fact"><b>Purchase orders</b><p>Companies can include a purchase order number or billing contact on the quote request so the invoice matches your paperwork.</p></div>
+      </div>
       <div class="cover">
         <div class="yes">
           <h3><span aria-hidden="true">✓</span>Guarantee covers</h3>
-          <p>Manufacturing defects, shipping damage, and anything that doesn't match your approved proof. Report within 14 days of delivery and we'll remake or refund, at our discretion.</p>
+          <p>Manufacturing defects, shipping damage, and anything that doesn't match your approved proof. Report within 14 days of delivery and we will remake or refund the item.</p>
         </div>
         <div class="no">
           <h3><span aria-hidden="true">✕</span>Not covered</h3>
           <p>Normal wear after use, misuse, care-instruction violations, and errors present in the approved proof. Review proofs carefully before approving.</p>
         </div>
+      </div>
+      <div class="care" id="care">
+        <h3>Care instructions</h3>
+        <ul>
+          <li>Metal plates: wipe with mild soap and water. Skip abrasive pads and harsh solvents.</li>
+          <li>Acrylic: wash with mild soap and water. Do not use ammonia, alcohol, or abrasive cleaners.</li>
+          <li>Wood: wipe with a dry or barely damp cloth and keep it out of standing water.</li>
+          <li>Leather: keep dry. Do not soak it.</li>
+          <li>If your proof includes a care note, follow that note. Care-instruction damage is not covered by the guarantee.</li>
+        </ul>
       </div>
     </div>
   </section>
@@ -840,34 +898,61 @@ footer{background:var(--ink);border-top:1px solid var(--line-dark)}
         <div><span class="num">07 / CONTACT</span><h2 id="contact-title">Start a project</h2></div>
       </div>
       <div class="contact">
-        <div class="mail">
+        <div class="mail" id="quote">
           <p class="label">Quotes, automation &amp; questions</p>
-          <p class="mail-lede">Email us a part, a marking job, or a task you want automated. We typically reply within 24 hours.</p>
-          <a class="mail-big" href="mailto:service@serialtags.com?subject=Quote%20request&amp;body=Hi%20Serial%20Tags%2C%0A%0AWhat%20I%20need%3A%20%0ASize%20%28inches%29%3A%20%0AMaterial%20/%20finish%3A%20%0AQuantity%3A%20%0ANeeded%20by%3A%20%0AShipping%20ZIP%3A%20%0A%0A%28Artwork%20or%20CAD%20files%20attached%29%0A%0AName%3A%20%0ACompany%3A%20%0A">
-            <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2.5" y="5" width="19" height="14" rx="1.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M3 6.5l9 6.5 9-6.5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg>
-            <span>service@serialtags.com</span>
-            <b aria-hidden="true">→</b>
-          </a>
-          <div class="mail-actions">
-            <a class="btn btn-accent" href="mailto:service@serialtags.com?subject=Quote%20request&amp;body=Hi%20Serial%20Tags%2C%0A%0AWhat%20I%20need%3A%20%0ASize%20%28inches%29%3A%20%0AMaterial%20/%20finish%3A%20%0AQuantity%3A%20%0ANeeded%20by%3A%20%0AShipping%20ZIP%3A%20%0A%0A%28Artwork%20or%20CAD%20files%20attached%29%0A%0AName%3A%20%0ACompany%3A%20%0A">Start a quote email →</a>
-            <a class="btn btn-ghost" href="mailto:service@serialtags.com?subject=Automation%20inquiry&amp;body=Hi%20Serial%20Tags%2C%0A%0AThe%20task%20or%20process%3A%20%0AHow%20it%27s%20done%20today%20%28who%2C%20how%20often%2C%20how%20long%29%3A%20%0AWhat%20we%27d%20like%20it%20to%20do%3A%20%0ARough%20volume%20%28per%20day%20or%20week%29%3A%20%0ALocation%20%28city/state%29%3A%20%0A%0A%28Photos%20or%20video%20of%20the%20setup%20attached%29%0A%0AName%3A%20%0ACompany%3A%20%0A">Automation inquiry →</a>
-            <button class="copy" type="button" data-copy="service@serialtags.com">Copy address</button>
-          </div>
-          <p class="label">What to include</p>
-          <ol class="checklist">
-            <li>What you need made</li>
-            <li>Size in inches</li>
-            <li>Material and finish</li>
-            <li>Quantity and deadline</li>
-            <li>Shipping ZIP code</li>
-            <li class="key">Attach artwork or CAD files</li>
-          </ol>
+          <p class="mail-lede">Send a part, a marking job, or a task you want automated. We typically reply within 24 hours.</p>
+          <form class="quote-form" id="quote-form" action="https://formsubmit.co/service@serialtags.com" method="POST" enctype="multipart/form-data">
+            <input type="hidden" name="_subject" value="Quote request from serialtags.com">
+            <input type="hidden" name="_next" value="https://www.serialtags.com/thanks.html">
+            <input type="hidden" name="_template" value="table">
+            <label class="hp">Leave blank<input type="text" name="_honey" tabindex="-1" autocomplete="off"></label>
+            <div class="row">
+              <label>Name<input name="name" autocomplete="name" required></label>
+              <label>Email<input name="email" type="email" autocomplete="email" required></label>
+            </div>
+            <div class="row">
+              <label>Company<input name="company" autocomplete="organization"></label>
+              <label>Project type
+                <select name="project_type" id="project-type">
+                  <option value="Part or marking">Part or marking</option>
+                  <option value="Automation">Automation</option>
+                  <option value="Gift or event">Gift or event</option>
+                </select>
+              </label>
+            </div>
+            <label>What you need<textarea name="need" required placeholder="Part, marking, or task"></textarea></label>
+            <div class="row">
+              <label>Size in inches<input name="size"></label>
+              <label>Material and finish<input name="material"></label>
+            </div>
+            <div class="row">
+              <label>Quantity<input name="quantity"></label>
+              <label>Needed by<input name="deadline"></label>
+            </div>
+            <div class="row">
+              <label>Shipping ZIP<input name="zip" autocomplete="postal-code"></label>
+              <label>PO or billing contact<input name="purchase_order"></label>
+            </div>
+            <label>Artwork or CAD file<input name="attachment" type="file"></label>
+            <p class="hint">Optional. One file, 10 MB or smaller. SVG, PDF, DXF, STEP, PNG, or JPG works for most jobs.</p>
+            <p class="err" id="quote-error" hidden></p>
+            <div class="mail-actions">
+              <button class="btn btn-accent" type="submit">Send quote request →</button>
+              <a class="btn btn-ghost" href="mailto:service@serialtags.com">Email service@serialtags.com</a>
+              <button class="copy" type="button" data-copy="service@serialtags.com">Copy address</button>
+            </div>
+            <p class="hint">Sending uses FormSubmit to deliver the request to our inbox. Details are on the <a href="privacy.html">privacy page</a>.</p>
+          </form>
         </div>
         <div class="side">
           <div>
-            <p class="label">Ready-made items</p>
-            <p>Single pieces and gifts, no quote needed. Our Etsy storefront is being stocked.</p>
-            <div class="cta"><span class="btn btn-soon">Etsy store <em>Coming soon</em></span></div>
+            <p class="label">Shop</p>
+            <p>Serial Tags LLC<br>Clermont, Florida 34714<br>Serving Central Florida and shipping nationwide.</p>
+            <p><a class="map" href="https://www.google.com/maps/search/?api=1&amp;query=Clermont%2C%20FL%2034714" target="_blank" rel="noopener">Map of Clermont</a></p>
+          </div>
+          <div>
+            <p class="label">Before you send</p>
+            <p>Quotes typically go out within 24 hours. Read the <a href="#care">care instructions</a> and the <a href="privacy.html">privacy note</a>.</p>
           </div>
         </div>
       </div>
@@ -878,7 +963,7 @@ footer{background:var(--ink);border-top:1px solid var(--line-dark)}
 
 <footer>
   <div class="wrap foot">
-    <span>&copy; <span id="yr">2026</span> Serial Tags LLC · Clermont, FL · <a href="mailto:service@serialtags.com">service@serialtags.com</a></span>
+    <span>&copy; <span id="yr">2026</span> Serial Tags LLC · Clermont, FL · <a href="mailto:service@serialtags.com">service@serialtags.com</a> · <a href="privacy.html">Privacy</a> · <a href="#care">Care</a></span>
     <span>All trademarks are the property of their respective owners.</span>
   </div>
 </footer>
@@ -886,13 +971,23 @@ footer{background:var(--ink);border-top:1px solid var(--line-dark)}
 <script>
 (function(){
   var btns=document.querySelectorAll(".filter"),cards=document.querySelectorAll("#catalog .card[data-cat]"),status=document.getElementById("catalog-status");
-  btns.forEach(function(b){b.addEventListener("click",function(){
-    var f=b.dataset.filter;
-    btns.forEach(function(x){x.setAttribute("aria-pressed",x===b?"true":"false")});
+  function applyFilter(f){
+    btns.forEach(function(x){x.setAttribute("aria-pressed",x.dataset.filter===f?"true":"false")});
     var n=0;
     cards.forEach(function(c){c.hidden=!(f==="all"||c.dataset.cat===f);if(!c.hidden)n++});
     status.textContent="Showing "+n+" of "+cards.length+" products";
-  })});
+  }
+  btns.forEach(function(b){b.addEventListener("click",function(){applyFilter(b.dataset.filter)})});
+  document.querySelectorAll("[data-filter-link]").forEach(function(a){
+    a.addEventListener("click",function(){applyFilter(a.dataset.filterLink)});
+  });
+  document.querySelectorAll("[data-quote]").forEach(function(a){
+    a.addEventListener("click",function(){
+      var sel=document.getElementById("project-type");
+      if(!sel)return;
+      sel.value=a.dataset.quote==="automation"?"Automation":"Part or marking";
+    });
+  });
   /* materials: popover opened by click or tap */
   var MD=JSON.parse(document.getElementById("mat-data").textContent),pop=document.getElementById("mat-pop"),
       pSw=document.getElementById("mp-sw"),pNm=document.getElementById("mp-name"),pNt=document.getElementById("mp-note"),
@@ -901,11 +996,16 @@ footer{background:var(--ink);border-top:1px solid var(--line-dark)}
     el.textContent=/t-twotone|t-metaltwo|t-painted/.test(t)?"Aa":""}
   function closePop(){if(!openChip)return;openChip.setAttribute("aria-expanded","false");pop.hidden=true;var c=openChip;openChip=null;return c}
   function place(chip){
-    if(matchMedia("(max-width:860px)").matches){pop.style.left="";pop.style.top="";return}
-    var r=chip.getBoundingClientRect(),w=pWrap.getBoundingClientRect(),pw=pop.offsetWidth,
-        left=Math.max(16,Math.min(r.left-w.left,w.width-pw-16));
-    pop.style.left=left+"px";pop.style.top=(r.bottom-w.top+10)+"px";
+    if(matchMedia("(max-width:860px)").matches){pop.style.left="";pop.style.top="";pop.classList.remove("above");return}
+    var r=chip.getBoundingClientRect(),w=pWrap.getBoundingClientRect(),pw=pop.offsetWidth,ph=pop.offsetHeight,
+        left=Math.max(16,Math.min(r.left-w.left,w.width-pw-16)),
+        below=r.bottom-w.top+10,
+        above=r.top-w.top-ph-10,
+        useAbove=(window.innerHeight-r.bottom)<ph+16 && r.top>ph+16;
+    pop.classList.toggle("above",useAbove);
+    pop.style.left=left+"px";pop.style.top=(useAbove?above:below)+"px";
     pop.style.setProperty("--arrow",Math.max(14,Math.min(r.left-w.left-left+18,pw-28))+"px");
+    pop.scrollIntoView({block:"nearest",inline:"nearest"});
   }
   function openPop(chip){
     var m=MD[chip.dataset.k];
@@ -924,6 +1024,8 @@ footer{background:var(--ink);border-top:1px solid var(--line-dark)}
       pCols.appendChild(d);
     });
     pickColor(0);pop.hidden=false;place(chip);
+    var closeBtn=pop.querySelector(".mp-x");
+    if(closeBtn)closeBtn.focus();
   }
   document.querySelectorAll(".chip").forEach(function(ch){
     ch.addEventListener("click",function(e){e.stopPropagation();if(openChip===ch)closePop();else openPop(ch)});
@@ -931,7 +1033,19 @@ footer{background:var(--ink);border-top:1px solid var(--line-dark)}
   pop.addEventListener("click",function(e){e.stopPropagation()});
   pop.querySelector(".mp-x").addEventListener("click",function(){var c=closePop();if(c)c.focus()});
   document.addEventListener("click",closePop);
-  document.addEventListener("keydown",function(e){if(e.key==="Escape"){var c=closePop();if(c)c.focus()}});
+  document.addEventListener("keydown",function(e){
+    if(e.key==="Escape"){
+      if(openChip){var c=closePop();if(c)c.focus();return}
+      if(hdr.classList.contains("open")){hdr.classList.remove("open");mb.setAttribute("aria-expanded","false");mb.focus()}
+    }
+    if(e.key==="Tab"&&openChip&&!pop.hidden){
+      var f=pop.querySelectorAll("button");
+      if(!f.length)return;
+      var first=f[0],last=f[f.length-1];
+      if(e.shiftKey&&document.activeElement===first){e.preventDefault();last.focus()}
+      else if(!e.shiftKey&&document.activeElement===last){e.preventDefault();first.focus()}
+    }
+  });
   window.addEventListener("resize",function(){if(openChip)place(openChip)});
   document.querySelectorAll("[data-u]").forEach(function(a){
     var e=a.dataset.u+"@"+"serialtags.com";a.href="mailto:"+e;a.textContent=e;
@@ -953,11 +1067,29 @@ footer{background:var(--ink);border-top:1px solid var(--line-dark)}
 
   /* copy email */
   document.querySelectorAll("[data-copy]").forEach(function(b){b.addEventListener("click",function(){
-    if(!navigator.clipboard)return;
-    navigator.clipboard.writeText(b.dataset.copy).then(function(){
-      var t=b.textContent;b.textContent="Copied ✓";setTimeout(function(){b.textContent=t},1600);
-    });
+    var value=b.dataset.copy,t=b.textContent;
+    function done(ok){b.textContent=ok?"Copied ✓":"Copy failed";setTimeout(function(){b.textContent=t},1600)}
+    if(navigator.clipboard&&navigator.clipboard.writeText){
+      navigator.clipboard.writeText(value).then(function(){done(true)},function(){fallback()});
+    } else fallback();
+    function fallback(){
+      var i=document.createElement("textarea");
+      i.value=value;i.setAttribute("readonly","");i.style.position="fixed";i.style.left="-9999px";
+      document.body.appendChild(i);i.select();
+      var ok=false;try{ok=document.execCommand("copy")}catch(err){ok=false}
+      document.body.removeChild(i);done(ok);
+    }
   })});
+  var quoteForm=document.getElementById("quote-form"),quoteErr=document.getElementById("quote-error");
+  if(quoteForm)quoteForm.addEventListener("submit",function(e){
+    var file=quoteForm.querySelector("input[type=file]");
+    if(file&&file.files[0]&&file.files[0].size>10*1024*1024){
+      e.preventDefault();
+      quoteErr.hidden=false;
+      quoteErr.textContent="That file is larger than 10 MB. Send a smaller file, or email it to service@serialtags.com.";
+      file.focus();
+    }
+  });
 
 })();
 </script>
