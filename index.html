@@ -79,7 +79,7 @@ a:hover{color:var(--accent)}
 /* Header */
 header{position:sticky;top:0;z-index:10;background:var(--ink);border-bottom:1px solid var(--line-dark)}
 .head{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px 24px;padding:14px 16px}
-.wordmark{display:flex;align-items:center;gap:10px;color:#fff;font:600 17px/1 var(--mono);letter-spacing:.06em;text-decoration:none}
+.wordmark{display:flex;align-items:center;gap:10px;color:#fff;font:600 17px/1 var(--mono);letter-spacing:.06em;text-decoration:none;white-space:nowrap}
 .wordmark svg{width:28px;height:28px;flex:none}
 .wordmark span{color:var(--on-dark-muted);font-weight:400}
 nav ul{display:flex;flex-wrap:wrap;gap:4px 22px;margin:0;padding:0;list-style:none}
@@ -93,7 +93,7 @@ nav a:hover{color:var(--accent)}
 .hero h1 em{font-style:normal;color:var(--accent)}
 .hero p.lede{margin:0;max-width:52ch;color:var(--on-dark-muted);font-size:17px}
 .cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
-.btn{display:inline-flex;align-items:center;gap:8px;padding:13px 18px;border:1px solid currentColor;font:500 13px/1 var(--mono);text-transform:uppercase;letter-spacing:.06em;text-decoration:none}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:13px 18px;border:1px solid currentColor;font:500 13px/1 var(--mono);text-transform:uppercase;letter-spacing:.06em;text-decoration:none;white-space:nowrap}
 .btn-accent{background:var(--accent-bg);border-color:var(--accent-bg);color:#fff}
 .btn-accent:hover{background:var(--accent-bg-hover);border-color:var(--accent-bg-hover);color:#fff}
 .btn-ghost{color:var(--on-dark)}
@@ -141,10 +141,11 @@ section{padding:72px 0;scroll-margin-top:88px}
 .card h3{margin:0 0 6px;font:600 17px/1.3 var(--sans)}
 .card p{margin:0 0 16px;font-size:14.5px;color:var(--muted);flex:1}
 .tags{display:flex;flex-wrap:wrap;gap:6px;margin:0;padding:12px 0 0;list-style:none;border-top:1px dashed var(--rule)}
-.tags li{font:500 11px/1 var(--mono);text-transform:uppercase;letter-spacing:.06em;padding:5px 7px;background:var(--bg);color:var(--muted)}
+.tags li{font:500 12px/1.2 var(--mono);text-transform:uppercase;letter-spacing:.06em;padding:6px 8px;background:var(--bg);color:var(--muted)}
 .card-custom{background:transparent;border:1px dashed var(--muted)}
 .card-custom .plus{width:40px;height:40px;display:grid;place-items:center;border:1px dashed var(--accent);color:var(--accent);font:500 22px/1 var(--mono)}
-.card-link{padding-top:12px;border-top:1px dashed var(--rule);font:500 12px/1.4 var(--mono);text-transform:uppercase;letter-spacing:.06em;color:var(--accent);text-decoration:none}
+.card-link{margin-top:auto;padding-top:12px;border-top:1px dashed var(--rule);font:500 12px/1.4 var(--mono);text-transform:uppercase;letter-spacing:.06em;color:var(--accent);text-decoration:none}
+.a-card .card-link{border-top-color:var(--line-dark)}
 
 /* Automation */
 .a-head{display:grid;grid-template-columns:1.1fr 1fr;gap:32px;align-items:center;margin-bottom:36px}
@@ -159,7 +160,7 @@ section{padding:72px 0;scroll-margin-top:88px}
 .a-card h3{margin:0 0 6px;color:#fff;font:600 17px/1.3 var(--sans)}
 .a-card p{margin:0 0 16px;font-size:14.5px;color:var(--on-dark-muted);flex:1}
 .a-tags{list-style:none;margin:0;padding:12px 0 0;display:flex;flex-wrap:wrap;gap:6px;border-top:1px dashed var(--line-dark)}
-.a-tags li{font:500 11px/1 var(--mono);text-transform:uppercase;letter-spacing:.06em;padding:5px 7px;background:#1b1d21;color:var(--on-dark-muted)}
+.a-tags li{font:500 12px/1.2 var(--mono);text-transform:uppercase;letter-spacing:.06em;padding:6px 8px;background:#1b1d21;color:var(--on-dark-muted)}
 .a-foot{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:20px;margin-top:28px;padding-top:24px;border-top:1px solid var(--line-dark)}
 .a-steps{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:10px 28px;color:var(--on-dark);font-size:14.5px}
 .a-steps b{font:600 12px/1 var(--mono);color:var(--accent);margin-right:8px}
@@ -310,12 +311,12 @@ details p{margin:0;padding:0 18px 18px;color:var(--muted)}
 .mail-big:hover{color:#fff;background:rgba(229,112,58,.16);box-shadow:5px 5px 0 var(--accent)}
 .mail-big:hover b{transform:translateX(4px)}
 .mail-big:focus-visible{outline:2px solid #fff;outline-offset:3px}
-.mail-actions{display:flex;flex-wrap:wrap;align-items:center;gap:12px;margin:16px 0 26px}
+.mail-actions{display:flex;flex-wrap:wrap;align-items:center;gap:12px;margin:16px 0 10px}
 .checklist{list-style:none;counter-reset:c;margin:10px 0 0;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:8px 16px;font-size:15px;color:var(--on-dark)}
 .checklist li{counter-increment:c;display:flex;gap:10px;align-items:baseline}
 .checklist li::before{content:counter(c,decimal-leading-zero);font:600 12px/1 var(--mono);color:var(--accent)}
 .checklist .key{color:#fff;font-weight:600}
-.copy{appearance:none;cursor:pointer;display:inline-block;background:none;border:1px dashed var(--on-dark-muted);color:var(--on-dark);padding:8px 12px;font:500 12px/1 var(--mono);text-transform:uppercase;letter-spacing:.06em}
+.copy{appearance:none;cursor:pointer;display:inline;background:none;border:0;padding:0;color:#fff;font:inherit;text-decoration:underline;text-underline-offset:2px}
 .copy:hover{border-color:var(--accent);color:var(--accent)}
 .contact .big{display:inline-block;margin:10px 0 18px;color:#fff;font:600 clamp(18px,3.4vw,26px)/1.3 var(--mono);word-break:break-all}
 .side p{color:var(--on-dark-muted);margin:10px 0 0}
@@ -342,14 +343,14 @@ footer{background:var(--ink);border-top:1px solid var(--line-dark)}
   .steps li:nth-child(2) .dot::after{display:none}
   .contact,.cover{grid-template-columns:1fr}
 }
-@media (max-width:720px){
+@media (max-width:1040px){
   .menu-btn{display:block}
   .head{flex-wrap:wrap}
   .head-cta{margin-left:auto}
   nav{order:3;flex-basis:100%;display:none}
   header.open nav{display:block}
   nav ul{flex-direction:column;gap:0;padding:6px 0 4px}
-  nav a{display:block;padding:10px 0;border-top:1px solid var(--line-dark)}
+  nav a{display:block;padding:12px 0;border-top:1px solid var(--line-dark)}
 }
 @media (max-width:520px){
   .head{flex-wrap:wrap;gap:8px 12px}
@@ -374,8 +375,8 @@ footer{background:var(--ink);border-top:1px solid var(--line-dark)}
 .skip:focus{transform:none}
 a:focus-visible,button:focus-visible,summary:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
 .paths{display:flex;flex-wrap:wrap;gap:10px;margin-top:18px}
-.paths a{color:var(--on-dark);font:500 12px/1.3 var(--mono);text-transform:uppercase;letter-spacing:.06em;text-decoration:none;border-bottom:1px solid var(--accent);padding-bottom:2px}
-.paths a:hover{color:var(--accent)}
+.paths a{display:inline-flex;align-items:center;min-height:44px;padding:10px 14px;border:1px solid var(--line-dark);color:var(--on-dark);font:500 12px/1.3 var(--mono);text-transform:uppercase;letter-spacing:.06em;text-decoration:none}
+.paths a:hover{color:#fff;border-color:var(--accent)}
 .card-custom{grid-column:1/-1}
 .facts{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:28px}
 .fact{border:1px solid var(--line-dark);background:var(--ink-2);padding:16px 18px}
@@ -387,8 +388,20 @@ a:focus-visible,button:focus-visible,summary:focus-visible,input:focus-visible,s
 .care li{margin:0 0 6px}
 .quote-form{display:grid;gap:12px;margin-top:8px}
 .quote-form label{display:grid;gap:6px;color:var(--on-dark);font-size:14px}
-.quote-form input,.quote-form select,.quote-form textarea{width:100%;min-height:44px;padding:10px 12px;border:1px solid var(--line-dark);background:var(--ink);color:#fff;font:16px/1.4 var(--sans)}
+.quote-form .req,.quote-form .opt{font:500 11px/1 var(--mono);letter-spacing:.06em;text-transform:uppercase}
+.quote-form .req{color:#e5703a}
+.quote-form .opt{color:var(--on-dark-muted)}
+.quote-form input,.quote-form select,.quote-form textarea{width:100%;min-height:44px;padding:10px 12px;border:1px solid #8d9096;background:#f7f6f2;color:#16181b;font:16px/1.4 var(--sans)}
 .quote-form textarea{min-height:120px;resize:vertical}
+.quote-form input::placeholder,.quote-form textarea::placeholder{color:#5a5d62}
+.quote-form input[type=file]{padding:8px;background:#f7f6f2}
+.quote-form input[type=file]::file-selector-button{margin-right:10px;padding:8px 12px;border:1px solid #16181b;background:#16181b;color:#fff;font:500 12px/1 var(--mono);text-transform:uppercase;letter-spacing:.06em;cursor:pointer}
+.quote-alt{margin:4px 0 0;color:var(--on-dark-muted);font-size:14px}
+.quote-alt a,.quote-alt button{color:#fff}
+.mp-quote{display:inline-flex;margin-top:14px;color:var(--accent);font:500 12px/1.3 var(--mono);text-transform:uppercase;letter-spacing:.06em;text-decoration:none}
+.side ol{margin:10px 0 0;padding-left:18px;color:var(--on-dark)}
+.side li{margin:0 0 6px}
+.faq-next{margin:18px 0 0}
 .quote-form .row{display:grid;grid-template-columns:1fr 1fr;gap:12px}
 .quote-form .hint{margin:0;color:var(--on-dark-muted);font-size:13.5px}
 .quote-form .err{margin:0;color:#ffb4a8;font-size:14px}
@@ -441,7 +454,7 @@ a:focus-visible,button:focus-visible,summary:focus-visible,input:focus-visible,s
         <div>
           <p class="label">Laser engraving · Custom parts · Industrial automation</p>
           <h1>Precision parts, permanent markings, <em>smarter workflows.</em></h1>
-          <p class="lede">Data plates, signage, and custom parts, plus microcontroller-based automation that gives your team back hours every week. Designed, built, and tested in our own shop in Clermont, Florida.</p>
+          <p class="lede">Data plates, signage, and custom parts, plus microcontroller-based automation that gives your team back hours every week. Gifts and event pieces are quoted the same way. Designed, built, and tested in our own shop in Clermont, Florida.</p>
           <div class="cta hero-cta">
             <a class="btn btn-accent btn-lg" href="#quote">Start a quote →</a>
             <a class="btn btn-ghost btn-lg" href="#automation">Automate a task</a>
@@ -534,84 +547,98 @@ a:focus-visible,button:focus-visible,summary:focus-visible,input:focus-visible,s
             <h3>Equipment data plates</h3>
             <p>High-contrast engraved equipment ID plates, rating badges, and serial tags that hold up to heat, oil, and weather.</p>
             <ul class="tags"><li>Stainless</li><li>Aluminum</li></ul>
+            <a class="card-link" href="#quote" data-quote-item="Equipment data plates">Quote this →</a>
           </li>
           <li class="card" data-cat="ind">
             <div class="card-top"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4.5 20h4M6.5 20v-6l4.8-3M11.3 11l4.8-2.6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/><circle cx="6.5" cy="14" r="1.1" fill="currentColor"/><circle cx="11.3" cy="11" r="1.1" fill="currentColor"/><path d="M16.1 8.4l2-1.6M16.1 8.4l1.6 2" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg></div>
             <h3>End-of-arm tooling plates</h3>
             <p>EOAT mounting plates for cobots, with bolt patterns for vacuum cups and grippers. Ready to mount.</p>
             <ul class="tags"><li>Aluminum</li><li>Delrin</li><li>CNC</li></ul>
+            <a class="card-link" href="#quote" data-quote-item="End-of-arm tooling plates">Quote this →</a>
           </li>
           <li class="card" data-cat="ind">
             <div class="card-top"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><ellipse cx="12" cy="6.5" rx="7" ry="2" fill="none" stroke="currentColor" stroke-width="1.8"/><ellipse cx="12" cy="11" rx="7" ry="2" fill="none" stroke="currentColor" stroke-width="1.8"/><ellipse cx="12" cy="15.5" rx="7" ry="2" fill="none" stroke="currentColor" stroke-width="1.8"/></svg></div>
             <h3>Shim stock &amp; spacers</h3>
             <p>Tight-tolerance, burr-free shims and spacers in production quantities.</p>
             <ul class="tags"><li>Stainless</li><li>Brass</li><li>Polymers</li></ul>
+            <a class="card-link" href="#quote" data-quote-item="Shim stock &amp; spacers">Quote this →</a>
           </li>
           <li class="card" data-cat="ind">
             <div class="card-top"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.5c3 4 5.5 7.4 5.5 10.3a5.5 5.5 0 1 1-11 0C6.5 10.9 9 7.5 12 3.5z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><path d="M4 20.5h16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg></div>
             <h3>Surface structuring</h3>
             <p>Laser texturing that makes surfaces hydrophobic or hydrophilic, or changes friction. The proof shows the texture before production starts.</p>
             <ul class="tags"><li>Metals</li><li>Texturing</li></ul>
+            <a class="card-link" href="#quote" data-quote-item="Surface structuring">Quote this →</a>
           </li>
           <li class="card" data-cat="med">
             <div class="card-top"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l8 4.6v8.8L12 21l-8-4.6V7.6L12 3z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><path d="M12 8.5v5M12 16.3v.1" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg></div>
             <h3>Placards &amp; safety signage</h3>
             <p>Placards, valve tags, and facility signs made to the ANSI, OSHA, or ISO specs you provide. Built for long outdoor service.</p>
             <ul class="tags"><li>Aluminum</li><li>Two-tone</li><li>Outdoor</li></ul>
+            <a class="card-link" href="#quote" data-quote-item="Placards &amp; safety signage">Quote this →</a>
           </li>
           <li class="card" data-cat="med">
             <div class="card-top"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/><path d="M7 12V6.5M12 12V4.5M17 12V6.5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/><circle cx="7" cy="6.5" r="1" fill="currentColor"/><circle cx="12" cy="4.5" r="1" fill="currentColor"/><circle cx="17" cy="6.5" r="1" fill="currentColor"/></svg></div>
             <h3>Fluid &amp; pneumatic manifolds</h3>
             <p>Milled channels for microfluidics and pneumatic distribution blocks. The proof shows the channel layout before production starts.</p>
             <ul class="tags"><li>Acrylic</li><li>Delrin</li><li>Aluminum</li></ul>
+            <a class="card-link" href="#quote" data-quote-item="Fluid &amp; pneumatic manifolds">Quote this →</a>
           </li>
           <li class="card" data-cat="med">
             <div class="card-top"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="6" y="5.5" width="12" height="15" rx="1.6" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="12" cy="9" r=".9" fill="currentColor"/><path d="M9.6 9a2.4 2.4 0 0 1 4.8 0" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/><path d="M9 15h6M9 17.5h4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg></div>
             <h3>ID badge backers</h3>
             <p>Engraved two-tone acrylic backers with a slot for clips, lanyards, or reels. RFID-compatible.</p>
             <ul class="tags"><li>Two-tone acrylic</li><li>RFID-safe</li></ul>
+            <a class="card-link" href="#quote" data-quote-item="ID badge backers">Quote this →</a>
           </li>
           <li class="card" data-cat="auto">
             <div class="card-top"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="12" cy="4.7" r=".9" fill="currentColor"/><circle cx="18.6" cy="15.7" r=".9" fill="currentColor"/><circle cx="5.4" cy="15.7" r=".9" fill="currentColor"/></svg></div>
             <h3>Speaker spacer &amp; adapter rings</h3>
             <p>CNC-cut exterior marine birch plywood rings for custom audio retrofits.</p>
             <ul class="tags"><li>Marine birch</li><li>CNC</li></ul>
+            <a class="card-link" href="#quote" data-quote-item="Speaker spacer &amp; adapter rings">Quote this →</a>
           </li>
           <li class="card" data-cat="auto">
             <div class="card-top"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="7.5" width="18" height="9" rx="1.6" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M6 12h12" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg></div>
             <h3>Slim license plate deletes</h3>
             <p>Low-profile backs cut from UV-stabilized material that resists fading and cracking.</p>
             <ul class="tags"><li>UV-stable</li><li>Laser cut</li></ul>
+            <a class="card-link" href="#quote" data-quote-item="Slim license plate deletes">Quote this →</a>
           </li>
           <li class="card" data-cat="auto">
             <div class="card-top"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 5v14M17 5v14M7 12h10" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/><circle cx="7" cy="5" r="1" fill="currentColor"/><circle cx="7" cy="19" r="1" fill="currentColor"/><circle cx="17" cy="5" r="1" fill="currentColor"/><circle cx="17" cy="19" r="1" fill="currentColor"/></svg></div>
             <h3>Shift pattern badges</h3>
             <p>Engraved badges for custom shift knobs, consoles, and dashboards.</p>
             <ul class="tags"><li>Metal</li><li>Acrylic</li></ul>
+            <a class="card-link" href="#quote" data-quote-item="Shift pattern badges">Quote this →</a>
           </li>
           <li class="card" data-cat="evt">
             <div class="card-top"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 3.5h6c1.8 5 1.8 11.5 0 17H9c-1.8-5-1.8-11.5 0-17z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><path d="M6.4 8.3h11.2M6.4 15.4h11.2" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg></div>
             <h3>Engraved barrels</h3>
             <p>Detailed wine and whiskey barrel engraving for weddings and events.</p>
             <ul class="tags"><li>Oak</li><li>Engraved</li></ul>
+            <a class="card-link" href="#quote" data-quote-item="Engraved barrels">Quote this →</a>
           </li>
           <li class="card" data-cat="evt">
             <div class="card-top"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 14c0-5 3.5-8.5 8-8.5s8 3.5 8 8.5c0 3-1.5 5-3.5 5.5H7.5C5.5 19 4 17 4 14z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><path d="M8.5 11.3c.9-1 1.6-1 2.5 0M13 11.3c.9-1 1.6-1 2.5 0" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg></div>
             <h3>On-site food engraving</h3>
             <p>Logos and event details engraved onto food, coordinated with your caterer.</p>
             <ul class="tags"><li>On-site</li><li>Events</li></ul>
+            <a class="card-link" href="#quote" data-quote-item="On-site food engraving">Quote this →</a>
           </li>
           <li class="card" data-cat="evt">
             <div class="card-top"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="4.5" y="3.5" width="11" height="14" rx="1" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M15.5 8l4-2.3v12l-4-2.3" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
             <h3>Standees &amp; display stands</h3>
             <p>Laser-cut counter stands and free-standing standees for your products.</p>
             <ul class="tags"><li>Acrylic</li><li>Wood</li></ul>
+            <a class="card-link" href="#quote" data-quote-item="Standees &amp; display stands">Quote this →</a>
           </li>
           <li class="card" data-cat="evt">
             <div class="card-top"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.5v2.3" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/><rect x="10.3" y="5.6" width="3.4" height="1.8" rx=".5" fill="none" stroke="currentColor" stroke-width="1.6"/><circle cx="12" cy="14" r="7" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M8.3 14a3.7 3.7 0 0 1 3.7-3.7" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/></svg></div>
             <h3>Custom ornaments</h3>
             <p>Ornaments for gifts and corporate branding.</p>
             <ul class="tags"><li>Basswood</li><li>Leather</li><li>Acrylic</li></ul>
+            <a class="card-link" href="#quote" data-quote-item="Custom ornaments">Quote this →</a>
           </li>
           <li class="card card-custom">
             <div class="card-top"><span class="plus" aria-hidden="true">+</span></div>
@@ -655,36 +682,42 @@ a:focus-visible,button:focus-visible,summary:focus-visible,input:focus-visible,s
             <h3>Task automation</h3>
             <p>Hand off repetitive steps like counting, timing, sequencing, sorting, and dispensing, and free up hours every shift.</p>
             <ul class="a-tags"><li>Microcontrollers</li><li>Motors</li><li>Relays</li></ul>
+            <a class="card-link" href="#quote" data-quote-item="Task automation" data-quote="automation">Quote this →</a>
           </li>
           <li class="a-card">
             <svg class="a-icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/><path d="M8 12.5l2.7 2.7L16.5 9.5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
             <h3>Guided stations &amp; error-proofing</h3>
             <p>Lights, prompts, and checks at a workstation so each step gets done right the first time, with less rework.</p>
             <ul class="a-tags"><li>Pick-to-light</li><li>Step prompts</li><li>Counters</li></ul>
+            <a class="card-link" href="#quote" data-quote-item="Guided stations &amp; error-proofing" data-quote="automation">Quote this →</a>
           </li>
           <li class="a-card">
             <svg class="a-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 20h18M5 16l4-5 3 3 4-6 3 4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/><circle cx="19" cy="5" r="2" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
             <h3>Production tracking</h3>
             <p>See run time, cycle counts, and output per shift, and get a text or email when a machine stops or a process drifts.</p>
             <ul class="a-tags"><li>Cycle counts</li><li>Uptime</li><li>Text / email alerts</li></ul>
+            <a class="card-link" href="#quote" data-quote-item="Production tracking" data-quote="automation">Quote this →</a>
           </li>
           <li class="a-card">
             <svg class="a-icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="1.5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/><circle cx="8" cy="12" r="2" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/><path d="M13 10h5M13 14h3" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
             <h3>Control panels &amp; enclosures</h3>
             <p>Laser-cut housings and engraved, labeled panels, built in-house to fit the electronics inside.</p>
             <ul class="a-tags"><li>Engraved labels</li><li>Custom housings</li></ul>
+            <a class="card-link" href="#quote" data-quote-item="Control panels &amp; enclosures" data-quote="automation">Quote this →</a>
           </li>
           <li class="a-card">
             <svg class="a-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M14.5 4.5a4 4 0 0 0-5 5L4 15l3 3 5.5-5.5a4 4 0 0 0 5-5l-2.5 2.5-2-2 2.5-2.5z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
             <h3>Retrofits for existing equipment</h3>
             <p>Get more out of older machines by adding counters, sensors, and simple controls instead of replacing them.</p>
             <ul class="a-tags"><li>Counters</li><li>Indicators</li><li>Add-on controls</li></ul>
+            <a class="card-link" href="#quote" data-quote-item="Retrofits for existing equipment" data-quote="automation">Quote this →</a>
           </li>
           <li class="a-card">
             <svg class="a-icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="6" width="16" height="12" rx="1" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/><path d="M8 6V3M12 6V3M16 6V3M8 21v-3M12 21v-3M16 21v-3" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/><rect x="9" y="10" width="6" height="4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
             <h3>Prototypes &amp; one-offs</h3>
             <p>Test an idea on your floor with a working proof-of-concept before you commit to a larger build.</p>
             <ul class="a-tags"><li>Prototyping</li><li>Small batches</li></ul>
+            <a class="card-link" href="#quote" data-quote-item="Prototypes &amp; one-offs" data-quote="automation">Quote this →</a>
           </li>
       </ul>
 
@@ -786,6 +819,7 @@ a:focus-visible,button:focus-visible,summary:focus-visible,input:focus-visible,s
         </div>
         <div class="mp-colors" id="mp-colors" role="group" aria-label="Colors"></div>
         <p class="mp-color" id="mp-color"></p>
+        <a class="mp-quote" id="mp-quote" href="#quote">Quote this material →</a>
       </div>
       <script type="application/json" id="mat-data">{"aluminum": {"n": "Aluminum", "t": "t-metal", "d": "Brushed or anodized. Anodized aluminum engraves bright white.", "c": [["Brushed", "#d3d7db", "#a4a9af", "t-metal"], ["Black anodized", "#3a3d42", "#1a1b1e", "t-metal"], ["Red anodized", "#b23a3b", "#7a1c1d", "t-metal"], ["Blue anodized", "#3b64a8", "#1d3766", "t-metal"], ["Gold anodized", "#dcb65a", "#a07c2c", "t-metal"]]}, "stainless": {"n": "Stainless steel", "t": "t-metal", "d": "Marks dark and permanent. Holds up to heat, oil, and weather.", "c": [["Brushed", "#d9dcdf", "#9ea3a9", "t-metal"]]}, "brass": {"n": "Brass", "t": "t-metal", "d": "Warm tone that patinas over time.", "c": [["Polished", "#ecd07a", "#b8913c", "t-metal"], ["Antique", "#a8854a", "#6e5424", "t-metal"]]}, "copper": {"n": "Copper", "t": "t-metal", "d": "Warm reddish tone, darkens with age.", "c": [["Bright", "#e39a6a", "#a8603a", "t-metal"]]}, "titanium": {"n": "Titanium", "t": "t-ti", "d": "Heat-tint marking produces color on the metal itself.", "c": [["Heat-tint", "#8a8f96", "#5b6fb5", "t-ti"]]}, "zinc": {"n": "Zinc", "t": "t-metal", "d": "Clean marks on die-cast hardware.", "c": [["Natural", "#c3c9cd", "#8f969b", "t-metal"]]}, "iron": {"n": "Iron", "t": "t-metal", "d": "Deep marks on raw ferrous stock.", "c": [["Raw", "#7a7d82", "#45484c", "t-metal"]]}, "silver": {"n": "Silver", "t": "t-metal", "d": "Keepsakes and commemoratives.", "c": [["Sterling", "#eef0f2", "#b9bec3", "t-metal"]]}, "gold": {"n": "Gold", "t": "t-metal", "d": "Warm engraving, no coating needed.", "c": [["Yellow", "#f0cf72", "#c19a36", "t-metal"]]}, "platinum": {"n": "Platinum", "t": "t-metal", "d": "Fine detail on premium white metal.", "c": [["Natural", "#ececea", "#bdbdb8", "t-metal"]]}, "opaque": {"n": "Opaque", "t": "t-acrylic", "d": "Solid color, nothing shows through.", "c": [["Black", "#1a1a1a", "#1a1a1a", "t-acrylic"], ["White", "#f4f4f2", "#f4f4f2", "t-acrylic"], ["Red", "#c1272d", "#c1272d", "t-acrylic"], ["Blue", "#1f4e8c", "#1f4e8c", "t-acrylic"], ["Green", "#2e7d4f", "#2e7d4f", "t-acrylic"], ["Yellow", "#f2c230", "#f2c230", "t-acrylic"], ["Orange", "#e8702a", "#e8702a", "t-acrylic"], ["Purple", "#6a3fa0", "#6a3fa0", "t-acrylic"]]}, "frosted": {"n": "Matte / frosted", "t": "t-frost", "d": "Soft, diffused finish that resists glare and fingerprints.", "c": [["Clear frost", "#dfe6ea", "#dfe6ea", "t-frost"], ["Black matte", "#2a2a2a", "#2a2a2a", "t-frost"], ["White matte", "#f1f1ee", "#f1f1ee", "t-frost"], ["Blue frost", "#a9c9e0", "#a9c9e0", "t-frost"]]}, "iridescent": {"n": "Iridescent", "t": "t-irid", "d": "Color shifts as the viewing angle changes.", "c": [["Aurora", "#7fd1c7", "#a58bd8", "t-irid"], ["Sunset", "#f7b267", "#f25c54", "t-irid"], ["Ocean", "#5ec2d9", "#6a5acd", "t-irid"]]}, "metallic": {"n": "Metallic", "t": "t-metal", "d": "Metallic sheen without the cost of real metal.", "c": [["Gold", "#e2bf66", "#a8832c", "t-metal"], ["Silver", "#d8dcdf", "#9ea3a8", "t-metal"], ["Rose gold", "#ecb3a6", "#b87567", "t-metal"], ["Red", "#c4404a", "#7d1c24", "t-metal"], ["Blue", "#4b78c4", "#23427a", "t-metal"]]}, "pastel": {"n": "Pastel", "t": "t-acrylic", "d": "Soft, muted tones for gifts and events.", "c": [["Pink", "#f3c9d4", "#f3c9d4", "t-acrylic"], ["Mint", "#bfe6d3", "#bfe6d3", "t-acrylic"], ["Lavender", "#d7c8f0", "#d7c8f0", "t-acrylic"], ["Baby blue", "#c4dcf2", "#c4dcf2", "t-acrylic"], ["Peach", "#f8d3b8", "#f8d3b8", "t-acrylic"], ["Butter", "#f6e9a8", "#f6e9a8", "t-acrylic"]]}, "textured": {"n": "Textured", "t": "t-flute", "d": "Fluted, brushed, and ridged surfaces add depth and grip.", "c": [["Clear fluted", "#c9d6de", "#8aa0b0", "t-flute"], ["Black fluted", "#3a3a3a", "#111111", "t-flute"], ["White fluted", "#f5f5f3", "#cfcfcb", "t-flute"]]}, "patterned": {"n": "Patterned", "t": "t-check", "d": "Bold prints for a custom look.", "c": [["Checkered", "#222222", "#eeeeee", "t-check"], ["Buffalo plaid", "#b3261e", "#111111", "t-plaid"], ["Stripes", "#1f4e8c", "#f4f4f2", "t-stripe"]]}, "twotone": {"n": "Two-tone", "t": "t-twotone", "d": "Cap-and-core stock. Engraving cuts through the top color to reveal the core.", "c": [["Black / white", "#151515", "#f2f2f2", "t-twotone"], ["White / black", "#f2f2f2", "#151515", "t-twotone"], ["Red / white", "#b3261e", "#ffffff", "t-twotone"], ["Blue / white", "#1f4e8c", "#ffffff", "t-twotone"], ["Green / white", "#2e6b3a", "#ffffff", "t-twotone"], ["Gold / black", "#d4ae55", "#151515", "t-metaltwo"], ["Silver / black", "#cdd1d5", "#151515", "t-metaltwo"]]}, "glitter": {"n": "Fine glitter", "t": "t-glitter", "d": "Sparkle suspended inside the acrylic, so it can't rub off.", "c": [["Purple", "#6a4fb0", "#e6dbff", "t-glitter"], ["Gold", "#c9a24a", "#fff3c4", "t-glitter"], ["Silver", "#9aa1a8", "#ffffff", "t-glitter"], ["Rose", "#d88fa6", "#ffe3ec", "t-glitter"], ["Black", "#1b1b1b", "#d9d9d9", "t-glitter"], ["Blue", "#2d4fa3", "#dce6ff", "t-glitter"]]}, "pearl": {"n": "Pearl / swirl", "t": "t-pearl", "d": "Marbled, pearlescent depth.", "c": [["Pearl white", "#f5efe6", "#d9cfe2", "t-pearl"], ["Blue swirl", "#9bb8e0", "#eef3fb", "t-pearl"], ["Pink pearl", "#f1c9d6", "#fcf0f4", "t-pearl"], ["Black pearl", "#2b2b30", "#7a7a88", "t-pearl"]]}, "naturallook": {"n": "Natural-look", "t": "t-wood", "d": "Wood, stone, and leather looks without the upkeep.", "c": [["Wood look", "#b07b4f", "#8a5a34", "t-wood"], ["Marble look", "#f2f2f0", "#c4c4c0", "t-marble"], ["Leather look", "#8a5a38", "#6a4128", "t-leather"]]}, "biocore": {"n": "Rowmark BioCore™*", "t": "t-twotone", "d": "Biodegradable* two-ply acrylic. Engraving reveals the core color.", "c": [["Black / white", "#1e1e1e", "#f2f2f2", "t-twotone"], ["White / black", "#f2f2f2", "#1e1e1e", "t-twotone"], ["Blue / white", "#264d86", "#ffffff", "t-twotone"], ["Red / white", "#a8281f", "#ffffff", "t-twotone"]]}, "delrin": {"n": "Delrin (POM)", "t": "t-matte", "d": "Machinable polymer for tight-tolerance parts.", "c": [["White", "#f2f0ea", "#f2f0ea", "t-matte"], ["Black", "#222222", "#222222", "t-matte"]]}, "impact": {"n": "High-impact polymer", "t": "t-matte", "d": "Takes abuse without cracking.", "c": [["Black", "#232323", "#232323", "t-matte"], ["Gray", "#5b6167", "#5b6167", "t-matte"], ["White", "#ececea", "#ececea", "t-matte"]]}, "craft": {"n": "Opaque craft", "t": "t-acrylic", "d": "Budget-friendly solid colors for craft projects.", "c": [["Red", "#c8312f", "#c8312f", "t-acrylic"], ["Blue", "#2350a0", "#2350a0", "t-acrylic"], ["Yellow", "#f0c332", "#f0c332", "t-acrylic"], ["Green", "#2f8a4f", "#2f8a4f", "t-acrylic"], ["Black", "#1a1a1a", "#1a1a1a", "t-acrylic"], ["White", "#f5f5f3", "#f5f5f3", "t-acrylic"]]}, "crafttwo": {"n": "Two-tone craft", "t": "t-twotone", "d": "Cap-and-core craft stock that engraves to a contrasting color.", "c": [["Blue / white", "#1d4f91", "#ffffff", "t-twotone"], ["Black / white", "#151515", "#f2f2f2", "t-twotone"], ["Red / white", "#b3261e", "#ffffff", "t-twotone"]]}, "suede": {"n": "Faux suede", "t": "t-suede", "d": "Soft-touch, suede-look laminate.", "c": [["Tan", "#b08c64", "#957350", "t-suede"], ["Gray", "#7a7a7a", "#5f5f5f", "t-suede"], ["Black", "#2e2e2e", "#1c1c1c", "t-suede"], ["Navy", "#34406a", "#232c4d", "t-suede"]]}, "chalk": {"n": "Message Board", "t": "t-chalk", "d": "Chalkboard-style engraving stock.", "c": [["Green", "#2f4032", "#2f4032", "t-chalk"], ["Black", "#232527", "#232527", "t-chalk"]]}, "flexibrass": {"n": "FlexiBrass®", "t": "t-metaltwo", "d": "Flexible brass-tone sheet that engraves to black.", "c": [["Brass / black", "#dcbc62", "#151515", "t-metaltwo"]]}, "saddle": {"n": "Saddle tan", "t": "t-leather", "d": "Full-grain leather that darkens with handling.", "c": [["Tan", "#c08850", "#98673a", "t-leather"]]}, "black": {"n": "Black leather", "t": "t-leather", "d": "Deep black grain that hides everyday scuffs.", "c": [["Black", "#2a2a2a", "#141414", "t-leather"]]}, "faux": {"n": "Faux leather", "t": "t-leather", "d": "Leather look and feel without animal hide.", "c": [["Brown", "#7a5236", "#5a3a24", "t-leather"], ["Black", "#2a2a2a", "#161616", "t-leather"], ["White", "#ece6dc", "#d6cec2", "t-leather"], ["Red", "#9a2f2f", "#6e1e1e", "t-leather"]]}, "carbon": {"n": "Carbon fiber pattern", "t": "t-carbon", "d": "Woven carbon-fiber texture on leather-look stock.", "c": [["Black", "#2c2c2c", "#141414", "t-carbon"]]}, "basketball": {"n": "Basketball", "t": "t-ball", "d": "Pebble grain in basketball orange.", "c": [["Orange", "#e0742f", "#b8561c", "t-ball"]]}, "football": {"n": "Football", "t": "t-ball", "d": "Pebble grain in football brown.", "c": [["Brown", "#8a5530", "#63391c", "t-ball"]]}, "holo": {"n": "Holographic", "t": "t-irid", "d": "Iridescent sheen on pebbled stock.", "c": [["Rainbow", "#b9e0f0", "#e3b9f0", "t-irid"], ["Silver holo", "#e0e4ea", "#c9b9f0", "t-irid"]]}, "maple": {"n": "Maple", "t": "t-wood", "d": "Pale, tight grain. Engraves a crisp warm brown.", "c": [["Natural", "#ecd7ad", "#d3b27c", "t-wood"]]}, "oak": {"n": "Oak", "t": "t-wood", "d": "Prominent grain in a warm gold-brown.", "c": [["Natural", "#d0a066", "#a57740", "t-wood"]]}, "walnut": {"n": "Walnut", "t": "t-wood", "d": "Rich dark chocolate-brown hardwood.", "c": [["Natural", "#7a5033", "#4e3019", "t-wood"]]}, "cherry": {"n": "Cherry", "t": "t-wood", "d": "Warm reddish-brown that deepens over time.", "c": [["Natural", "#b0654a", "#7e412a", "t-wood"]]}, "cedar": {"n": "Red cedar", "t": "t-wood", "d": "Aromatic, with red and cream streaks.", "c": [["Natural", "#c46a46", "#8a4128", "t-wood"]]}, "painted": {"n": "Painted wood", "t": "t-painted", "d": "Painted face. Engraving reveals the natural wood underneath.", "c": [["Black", "#1f1f1f", "#d9b98a", "t-painted"], ["White", "#f3f2ee", "#d9b98a", "t-painted"], ["Navy", "#243a5e", "#d9b98a", "t-painted"], ["Teal", "#2e6b6b", "#d9b98a", "t-painted"], ["Red", "#a8322d", "#d9b98a", "t-painted"], ["Sage", "#8fa58a", "#d9b98a", "t-painted"]]}, "linen": {"n": "Linen", "t": "t-linen", "d": "Woven natural texture.", "c": [["Natural", "#dcd4c1", "#c9bfa8", "t-linen"], ["Gray", "#b9b7b0", "#a2a098", "t-linen"]]}, "denim": {"n": "Denim", "t": "t-denim", "d": "Sturdy cotton twill.", "c": [["Indigo", "#3f5d8c", "#2a4066", "t-denim"], ["Light wash", "#86a2c8", "#5c79a5", "t-denim"]]}, "makerstone": {"n": "MakerStone", "t": "t-marble", "d": "Real stone thin enough to laser.", "c": [["Slate", "#7d7a74", "#5c5a55", "t-marble"], ["Sandstone", "#cdbd9d", "#a8977a", "t-marble"]]}}</script>
       <p class="note">Tap any material for a closer look and its color options. Colors shown are common options; stock varies, so ask if you need something else.</p>
@@ -854,6 +888,7 @@ a:focus-visible,button:focus-visible,summary:focus-visible,input:focus-visible,s
         <details><summary>How does shipping work?</summary><p>We ship nationwide from Clermont, Florida. Shipping cost is included in your quote so there are no surprises.</p></details>
         <details><summary>What if something arrives wrong?</summary><p>Contact us within 14 days of delivery. Damaged, misprinted, or defective items are remade or refunded.</p></details>
       </div>
+      <p class="faq-next"><a class="btn btn-accent" href="#quote">Start a quote →</a></p>
     </div>
   </section>
 
@@ -907,12 +942,12 @@ a:focus-visible,button:focus-visible,summary:focus-visible,input:focus-visible,s
             <input type="hidden" name="_template" value="table">
             <label class="hp">Leave blank<input type="text" name="_honey" tabindex="-1" autocomplete="off"></label>
             <div class="row">
-              <label>Name<input name="name" autocomplete="name" required></label>
-              <label>Email<input name="email" type="email" autocomplete="email" required></label>
+              <label>Name <span class="req">Required</span><input name="name" autocomplete="name" required></label>
+              <label>Email <span class="req">Required</span><input name="email" type="email" autocomplete="email" required></label>
             </div>
             <div class="row">
-              <label>Company<input name="company" autocomplete="organization"></label>
-              <label>Project type
+              <label>Company <span class="opt">Optional</span><input name="company" autocomplete="organization"></label>
+              <label>Project type <span class="opt">Optional</span>
                 <select name="project_type" id="project-type">
                   <option value="Part or marking">Part or marking</option>
                   <option value="Automation">Automation</option>
@@ -920,28 +955,27 @@ a:focus-visible,button:focus-visible,summary:focus-visible,input:focus-visible,s
                 </select>
               </label>
             </div>
-            <label>What you need<textarea name="need" required placeholder="Part, marking, or task"></textarea></label>
+            <label>What you need <span class="req">Required</span><textarea name="need" required placeholder="Part, marking, or task"></textarea></label>
             <div class="row">
-              <label>Size in inches<input name="size"></label>
-              <label>Material and finish<input name="material"></label>
+              <label>Size in inches <span class="opt">Optional</span><input name="size"></label>
+              <label>Material and finish <span class="opt">Optional</span><input name="material" id="quote-material"></label>
             </div>
             <div class="row">
-              <label>Quantity<input name="quantity"></label>
-              <label>Needed by<input name="deadline"></label>
+              <label>Quantity <span class="opt">Optional</span><input name="quantity"></label>
+              <label>Needed by <span class="opt">Optional</span><input name="deadline"></label>
             </div>
             <div class="row">
-              <label>Shipping ZIP<input name="zip" autocomplete="postal-code"></label>
-              <label>PO or billing contact<input name="purchase_order"></label>
+              <label>Shipping ZIP <span class="opt">Optional</span><input name="zip" autocomplete="postal-code"></label>
+              <label>PO or billing contact <span class="opt">Optional</span><input name="purchase_order"></label>
             </div>
-            <label>Artwork or CAD file<input name="attachment" type="file"></label>
-            <p class="hint">Optional. One file, 10 MB or smaller. SVG, PDF, DXF, STEP, PNG, or JPG works for most jobs.</p>
+            <label>Artwork or CAD file <span class="opt">Optional</span><input name="attachment" type="file"></label>
+            <p class="hint">One file, 10 MB or smaller. SVG, PDF, DXF, STEP, PNG, or JPG works for most jobs.</p>
             <p class="err" id="quote-error" hidden></p>
             <div class="mail-actions">
               <button class="btn btn-accent" type="submit">Send quote request →</button>
-              <a class="btn btn-ghost" href="mailto:service@serialtags.com">Email service@serialtags.com</a>
-              <button class="copy" type="button" data-copy="service@serialtags.com">Copy address</button>
             </div>
-            <p class="hint">Sending uses FormSubmit to deliver the request to our inbox. Details are on the <a href="privacy.html">privacy page</a>.</p>
+            <p class="quote-alt">Or <a href="mailto:service@serialtags.com">email service@serialtags.com</a> · <button class="copy" type="button" data-copy="service@serialtags.com">Copy address</button></p>
+            <p class="hint">We use these details to quote and make the job. See the <a href="privacy.html">privacy note</a>.</p>
           </form>
         </div>
         <div class="side">
@@ -951,8 +985,17 @@ a:focus-visible,button:focus-visible,summary:focus-visible,input:focus-visible,s
             <p><a class="map" href="https://www.google.com/maps/search/?api=1&amp;query=Clermont%2C%20FL%2034714" target="_blank" rel="noopener">Map of Clermont</a></p>
           </div>
           <div>
-            <p class="label">Before you send</p>
-            <p>Quotes typically go out within 24 hours. Read the <a href="#care">care instructions</a> and the <a href="privacy.html">privacy note</a>.</p>
+            <p class="label">What happens next</p>
+            <ol>
+              <li>We reply with price, lead time, and shipping.</li>
+              <li>You approve a free digital proof.</li>
+              <li>We make the job and ship it.</li>
+            </ol>
+          </div>
+          <div>
+            <p class="label">Shop limits</p>
+            <p>Laser work area 19.61 x 12.56 inches. Typical tolerance ±0.005". Most products from 1 piece.</p>
+            <p><a href="#care">Care instructions</a> · <a href="privacy.html">Privacy</a></p>
           </div>
         </div>
       </div>
@@ -978,14 +1021,35 @@ a:focus-visible,button:focus-visible,summary:focus-visible,input:focus-visible,s
     status.textContent="Showing "+n+" of "+cards.length+" products";
   }
   btns.forEach(function(b){b.addEventListener("click",function(){applyFilter(b.dataset.filter)})});
+  function setType(value){
+    var sel=document.getElementById("project-type");
+    if(sel&&value)sel.value=value;
+  }
+  function fillNeed(text){
+    var need=document.querySelector("#quote-form textarea[name=need]");
+    if(need&&text&&!need.value.trim())need.value=text;
+  }
   document.querySelectorAll("[data-filter-link]").forEach(function(a){
-    a.addEventListener("click",function(){applyFilter(a.dataset.filterLink)});
+    a.addEventListener("click",function(){
+      applyFilter(a.dataset.filterLink);
+      setType(a.dataset.filterLink==="evt"?"Gift or event":"Part or marking");
+    });
   });
+  btns.forEach(function(b){b.addEventListener("click",function(){
+    if(b.dataset.filter==="evt")setType("Gift or event");
+    if(b.dataset.filter==="ind")setType("Part or marking");
+  })});
   document.querySelectorAll("[data-quote]").forEach(function(a){
     a.addEventListener("click",function(){
-      var sel=document.getElementById("project-type");
-      if(!sel)return;
-      sel.value=a.dataset.quote==="automation"?"Automation":"Part or marking";
+      setType(a.dataset.quote==="automation"?"Automation":"Part or marking");
+    });
+  });
+  document.querySelectorAll("[data-quote-item]").forEach(function(a){
+    a.addEventListener("click",function(){
+      var card=a.closest("[data-cat]");
+      if(a.dataset.quote==="automation")setType("Automation");
+      else setType(card&&card.dataset.cat==="evt"?"Gift or event":"Part or marking");
+      fillNeed(a.dataset.quoteItem);
     });
   });
   /* materials: popover opened by click or tap */
@@ -1015,6 +1079,8 @@ a:focus-visible,button:focus-visible,summary:focus-visible,input:focus-visible,s
     function pickColor(i){
       var c=m.c[i];paint(pSw,c[3],c[1],c[2]);
       pCl.textContent=(m.c.length>1?c[0]+" \u00b7 "+(i+1)+" of "+m.c.length+" colors":c[0]);
+      pop.dataset.material=m.n;
+      pop.dataset.color=c[0];
       pCols.querySelectorAll(".cdot").forEach(function(d,j){d.setAttribute("aria-pressed",j===i?"true":"false")});
     }
     if(m.c.length>1)m.c.forEach(function(c,i){
@@ -1032,6 +1098,13 @@ a:focus-visible,button:focus-visible,summary:focus-visible,input:focus-visible,s
   });
   pop.addEventListener("click",function(e){e.stopPropagation()});
   pop.querySelector(".mp-x").addEventListener("click",function(){var c=closePop();if(c)c.focus()});
+  document.getElementById("mp-quote").addEventListener("click",function(){
+    var field=document.getElementById("quote-material");
+    var label=pop.dataset.material||"";
+    if(pop.dataset.color)label+=" · "+pop.dataset.color;
+    if(field&&label)field.value=label;
+    closePop();
+  });
   document.addEventListener("click",closePop);
   document.addEventListener("keydown",function(e){
     if(e.key==="Escape"){
@@ -1039,7 +1112,7 @@ a:focus-visible,button:focus-visible,summary:focus-visible,input:focus-visible,s
       if(hdr.classList.contains("open")){hdr.classList.remove("open");mb.setAttribute("aria-expanded","false");mb.focus()}
     }
     if(e.key==="Tab"&&openChip&&!pop.hidden){
-      var f=pop.querySelectorAll("button");
+      var f=pop.querySelectorAll("button, a");
       if(!f.length)return;
       var first=f[0],last=f[f.length-1];
       if(e.shiftKey&&document.activeElement===first){e.preventDefault();last.focus()}
